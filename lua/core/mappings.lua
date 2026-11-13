@@ -31,7 +31,7 @@ cmap(nil, function()
 end, { "n", "yP" }, true)
 cmap({ desc = "Clean buffers" }, function()
 	vim.cmd("BDelete other")
-end, { "n", "<leader><BS>" }, true)
+end, { "n", "<leader>k" }, true)
 
 -----------------------
 -- option
