@@ -7,7 +7,7 @@ local plugins = {
 	},
 	{ "nvim-lua/plenary.nvim", lazy = true },
 
-	{ "nvim-treesitter/nvim-treesitter", branch = "master", lazy = false, build = ":TSUpdate" },
+	{ "nvim-treesitter/nvim-treesitter", branch = "main", lazy = false, build = ":TSUpdate" },
 
 	---------------------
 	-- AI
@@ -463,16 +463,16 @@ local plugins = {
 		cmd = { "MakeTable" },
 	},
 
-	{
-		"iamcco/markdown-preview.nvim",
-		init = function()
-			vim.g.mkdp_theme = "light"
-		end,
-		config = function()
-			vim.fn["mkdp#util#install"]()
-		end,
-		ft = { "markdown" },
-	},
+	-- {
+	-- 	"iamcco/markdown-preview.nvim",
+	-- 	init = function()
+	-- 		vim.g.mkdp_theme = "light"
+	-- 	end,
+	-- 	config = function()
+	-- 		vim.fn["mkdp#util#install"]()
+	-- 	end,
+	-- 	ft = { "markdown" },
+	-- },
 
 	-- Others
 	{
