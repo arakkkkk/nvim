@@ -14,7 +14,8 @@ return {
 	["@markup.heading.5"] = { fg = C.orange },
 	["@markup.heading.6"] = { fg = C.orange },
 
-	markdownCode = { fg = C.yellow },
+	markdownCode = { fg = C.yellow, bg = C.bg_1 },
+	["@markup.raw"] = { fg = C.yellow, bg = C.bg_1 },
 
 	markdownCodeDelimiter = { fg = C.yellow },
 
